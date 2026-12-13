@@ -1,29 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-<defs>
-<style>
-.s{fill:#fff;animation:tw 3s ease-in-out infinite}
-.s2{animation-delay:1s}.s3{animation-delay:2s}
-@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
-.t{font-family:'Courier New',monospace}
-.glow{animation:gl 2.5s ease-in-out infinite}
-@keyframes gl{0%,100%{opacity:.7}50%{opacity:1}}
-</style>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07040f"/><stop offset="1" stop-color="#1a0b3a"/></linearGradient>
-<radialGradient id="neb" cx=".25" cy=".4" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
-<radialGradient id="pl" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#efe6ff"/><stop offset=".3" stop-color="#a78bfa"/><stop offset=".65" stop-color="#5b3fb0"/><stop offset="1" stop-color="#150a33"/></radialGradient>
-<linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#c4b5fd"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-<linearGradient id="sab" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".15" stop-color="#22d3ee"/><stop offset="1" stop-color="#a5f3fc"/></linearGradient>
-<clipPath id="cp"><circle cx="950" cy="165" r="105"/></clipPath>
-</defs>
-<rect width="1200" height="320" fill="url(#bg)"/>
-<rect width="1200" height="320" fill="url(#neb)"/>
-<circle class="s" cx="60" cy="40" r="1.5"/><circle class="s s2" cx="140" cy="260" r="1.2"/><circle class="s s3" cx="210" cy="90" r="1.6"/><circle class="s" cx="300" cy="290" r="1.3"/><circle class="s s2" cx="380" cy="30" r="1.4"/><circle class="s s3" cx="460" cy="210" r="1.2"/><circle class="s" cx="540" cy="60" r="1.7"/><circle class="s s2" cx="610" cy="280" r="1.3"/><circle class="s s3" cx="690" cy="120" r="1.2"/><circle class="s" cx="740" cy="30" r="1.5"/><circle class="s s2" cx="780" cy="250" r="1.6"/><circle class="s s3" cx="1100" cy="50" r="1.4"/><circle class="s" cx="1150" cy="200" r="1.3"/><circle class="s s2" cx="1080" cy="290" r="1.6"/><circle class="s s3" cx="1170" cy="110" r="1.2"/><circle class="s" cx="830" cy="70" r="1.2"/><circle class="s s2" cx="90" cy="170" r="1.4"/><circle class="s s3" cx="420" cy="130" r="1.1"/>
-<g transform="rotate(-15 950 165)"><ellipse cx="950" cy="165" rx="215" ry="44" fill="none" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="9"/><ellipse cx="950" cy="165" rx="240" ry="50" fill="none" stroke="#a78bfa" stroke-opacity=".3" stroke-width="4"/></g>
-<circle cx="950" cy="165" r="105" fill="url(#pl)"/>
-<g clip-path="url(#cp)" opacity=".55"><g><animateTransform attributeName="transform" type="translate" from="-60 0" to="60 0" dur="9s" repeatCount="indefinite" additive="sum"/><ellipse cx="950" cy="110" rx="170" ry="9" fill="#e9ddff" opacity=".5"/><ellipse cx="950" cy="145" rx="170" ry="12" fill="#6d4bd1" opacity=".6"/><ellipse cx="960" cy="185" rx="170" ry="10" fill="#f3e8ff" opacity=".35"/><ellipse cx="940" cy="215" rx="170" ry="14" fill="#3b2488" opacity=".6"/><ellipse cx="985" cy="160" rx="22" ry="11" fill="#fff" opacity=".4"/></g></g>
-<g transform="rotate(-15 950 165)"><path d="M735 165 A215 44 0 0 0 1165 165" fill="none" stroke="#ddd2ff" stroke-opacity=".8" stroke-width="9"/></g>
-<text class="t" x="70" y="110" font-size="18" fill="#22d3ee" letter-spacing="4">&gt; LARISSA FERREIRA · DEV EM FORMAÇÃO</text>
-<text class="t" x="66" y="190" font-size="78" font-weight="bold" fill="url(#tt)">DeathWoops</text>
-<rect class="glow" x="70" y="212" width="460" height="5" rx="2.5" fill="url(#sab)"/>
-<text class="t" x="70" y="256" font-size="24" fill="#e9ddff">May the Force be with you ✦</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Larissa Ferreira · @DeathWoops</title>
+  <desc id="desc">Sistemas web, automação e dados. Um planeta violeta com anéis sob um céu estrelado.</desc>
+  <defs>
+    <style>
+      .name { font: bold 80px Arial, Helvetica, sans-serif; letter-spacing: -3px }
+      .topics { font: 30px Arial, Helvetica, sans-serif }
+      .handle { font: bold 25px 'Courier New', monospace; letter-spacing: 2px }
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: pulse 4s ease-in-out infinite alternate }
+        .late { animation-delay: -3s }
+        @keyframes pulse { from { opacity: .42 } to { opacity: 1 } }
+      }
+    </style>
+    <radialGradient id="sky" cx=".76" cy=".55" r=".75">
+      <stop stop-color="#502b9a"/>
+      <stop offset=".5" stop-color="#211547"/>
+      <stop offset="1" stop-color="#0b0a20"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset=".57" stop-color="#bda3ff" stop-opacity=".75"/>
+      <stop offset=".72" stop-color="#9c6bff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#7849ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="surface" cx=".12" cy=".14" r=".94">
+      <stop stop-color="#fff3ff"/>
+      <stop offset=".15" stop-color="#ceb1ff"/>
+      <stop offset=".41" stop-color="#9762fa"/>
+      <stop offset=".72" stop-color="#5d33bd"/>
+      <stop offset="1" stop-color="#2c1962"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx=".78" cy=".82" r=".86">
+      <stop stop-color="#0d082c"/>
+      <stop offset=".59" stop-color="#180d43" stop-opacity=".93"/>
+      <stop offset=".81" stop-color="#381476" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#7822a7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".82" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#c9b4ff" stop-opacity=".8"/>
+      <stop offset=".8" stop-color="#5a29ad" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b864ff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#ab9aff"/>
+      <stop offset=".28" stop-color="#fdfaff"/>
+      <stop offset=".57" stop-color="#d5c2ff"/>
+      <stop offset="1" stop-color="#9578f8"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfd1ff"/>
+    </linearGradient>
+    <clipPath id="disc"><circle r="115"/></clipPath>
+    <path id="star" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11Z"/>
+    <g id="dust" fill="#edeaff">
+      <circle cx="3" cy="57" r="1.3"/><circle cx="33" cy="109" r=".7"/>
+      <circle cx="47" cy="8" r=".9"/><circle cx="66" cy="87" r="1.1"/>
+      <circle cx="100" cy="37" r=".9"/><circle cx="120" cy="115" r="1.6"/>
+      <circle cx="137" cy="13" r=".8"/><circle cx="170" cy="61" r="1.4"/>
+      <circle cx="211" cy="25" r="1"/><circle cx="228" cy="95" r=".7"/>
+      <circle cx="252" cy="122" r="1.2"/><circle cx="268" cy="6" r=".9"/>
+      <circle cx="299" cy="70" r="1.5"/><circle cx="310" cy="13" r=".7"/>
+      <circle cx="347" cy="88" r="1"/><circle cx="371" cy="45" r="1.2"/>
+    </g>
+    <g id="rings" stroke="url(#ice)" fill="none">
+      <ellipse rx="190" ry="36" stroke-width="4" opacity=".42"/>
+      <ellipse rx="206" ry="41" stroke-width="13" opacity=".88"/>
+      <ellipse rx="220" ry="49" stroke-width="2"/>
+      <ellipse rx="235" ry="54" opacity=".65"/>
+    </g>
+    <clipPath id="front"><rect x="-250" y="0" width="500" height="72"/></clipPath>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#sky)"/>
+  <g opacity=".6">
+    <use xlink:href="#dust" transform="translate(18 0)"/>
+    <use xlink:href="#dust" transform="translate(388 20)"/>
+    <use xlink:href="#dust" transform="translate(779 8)"/>
+    <use xlink:href="#dust" transform="translate(32 313) scale(.9 -.43)"/>
+    <use xlink:href="#dust" transform="translate(361 323) scale(1 -.55)"/>
+    <use xlink:href="#dust" transform="translate(814 160)"/>
+    <use xlink:href="#dust" transform="translate(1076 70) rotate(69)"/>
+  </g>
+  <g transform="translate(938 159)">
+    <circle r="204" fill="url(#halo)"/>
+    <g transform="rotate(-19)">
+      <use xlink:href="#rings"/>
+      <circle r="115" fill="url(#surface)"/>
+      <g clip-path="url(#disc)" fill="none">
+        <path d="M-130-86 Q-14-39 121-78 M-144-21 Q0 24 124-16 M-140 56 Q-3 92 140 54" stroke="#fff2ff" opacity=".23" stroke-width="9"/>
+        <path d="M-140-63 Q-5-4 140-65 M-142 0 Q8 56 143 0" stroke="#501ba2" opacity=".28" stroke-width="17"/>
+        <path d="M-143-48 Q0 8 124-49 M-142-43 Q0 15 124-44 M-130-11 Q0 39 120-7" stroke="#fff4ff" opacity=".5" stroke-width="2"/>
+        <circle r="115" fill="url(#shadow)"/>
+        <path d="M-127 11Q-28 80 128 31" stroke="#05021d" opacity=".5" stroke-width="13"/>
+      </g>
+      <circle r="114.5" fill="none" stroke="url(#edge)" stroke-width="2"/>
+      <use xlink:href="#rings" clip-path="url(#front)"/>
+    </g>
+  </g>
+  <g fill="#f1eaff">
+    <use xlink:href="#star" x="710" y="85" class="pulse"/>
+    <use xlink:href="#star" x="1109" y="232" class="pulse late"/>
+    <use xlink:href="#star" transform="translate(645 263) scale(.6)"/>
+    <use xlink:href="#star" transform="translate(1049 36) scale(.55)"/>
+    <circle cx="788" cy="281" r="2.8"/><circle cx="1163" cy="156" r="2"/>
+  </g>
+  <use xlink:href="#star" fill="#74ecec" transform="translate(78 76) scale(1.35)"/>
+  <text class="handle" x="105" y="83" fill="#93f3fa">@DeathWoops</text>
+  <text class="name" x="61" y="177" fill="url(#ink)">Larissa Ferreira</text>
+  <text class="topics" x="66" y="238" fill="#ded6fa">Sistemas web<tspan dx="16" fill="#82eaf0">·</tspan><tspan dx="16">Automação</tspan><tspan dx="16" fill="#82eaf0">·</tspan><tspan dx="16">Dados</tspan></text>
 </svg>

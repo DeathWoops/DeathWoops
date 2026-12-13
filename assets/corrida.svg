@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+  <title id="title">Ranking mensal · Exemplo com dados fictícios</title>
+  <desc id="desc">Vega com 92 pontos, Lyra com 81 e Atlas com 68. As três naves avançam na mesma escala de 0 a 100.</desc>
+  <defs>
+    <style>
+      text { fill: #f6f4ff; font: bold 32px Arial, Helvetica, sans-serif }
+      .label { fill: #d3c9f6; font: bold 26px 'Courier New', monospace; letter-spacing: 2px }
+      .score { font: bold 32px 'Courier New', monospace; text-anchor: end }
+      @media (prefers-reduced-motion: no-preference) {
+        .race, .trail { animation: race 3.6s cubic-bezier(.22,.6,.25,1) both }
+        .trail { animation-name: trail }
+        @keyframes race { from { transform: translateX(var(--start)) } to { transform: translateX(0) } }
+        @keyframes trail { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+      }
+    </style>
+    <linearGradient id="space" x2="1" y2=".35">
+      <stop stop-color="#111028"/>
+      <stop offset="1" stop-color="#26194e"/>
+    </linearGradient>
+    <g id="ship" shape-rendering="crispEdges">
+      <path d="M-48-5h30V5h-30V2h-10v-4h10Z" fill="currentColor"/>
+      <path d="M-40-2h22v4h-22Z" fill="white"/>
+      <path d="M-27-8h9v-5h-5v-7h15v5h7v5h17v5h9v3h6v4h-6v3h-9v5H-1v5h-7v5h-15v-7h5V8h-9Z" fill="currentColor"/>
+      <path d="M-20-5h6v-4H8v4h8v3h7v4H9v3h-23V2h-6Z" fill="#fcfdff"/>
+      <path d="M0-6h8v4h5v4H0Z M-28-7h6V7h-6Z" fill="#403166"/>
+    </g>
+  </defs>
+  <rect width="1200" height="292" rx="18" fill="url(#space)"/>
+  <text class="label" x="41" y="45">RANKING MENSAL</text>
+  <text class="label" text-anchor="end" x="1159" y="45">DADOS FICTÍCIOS</text>
+  <path d="M194 72v190M403 72v190M612 72v190M821 72v190M1030 72v190" stroke="#cdc0ff" stroke-opacity=".27" stroke-width="2" stroke-dasharray="4 7"/>
+  <path d="M194 102h836M194 167h836M194 232h836" stroke="#9486c4" stroke-opacity=".25" stroke-width="4"/>
+  <text x="41" y="113">Vega</text>
+  <text x="41" y="178">Lyra</text>
+  <text x="41" y="243">Atlas</text>
+  <!-- A pista tem 836 unidades. Todas as naves partem de x=194. -->
+  <g transform="translate(194 0)" stroke-width="5">
+    <path class="trail" d="M0 102h738" stroke="#73eff7"/>
+    <path class="trail" d="M0 167h646" stroke="#c3a0ff"/>
+    <path class="trail" d="M0 232h537" stroke="#ff98be"/>
+  </g>
+  <g>
+    <g transform="translate(963 102)" color="#73eff7" style="--start:-769px">
+      <g class="race"><use xlink:href="#ship"/></g>
+    </g>
+    <g transform="translate(871 167)" color="#c3a0ff" style="--start:-677px">
+      <g class="race"><use xlink:href="#ship"/></g>
+    </g>
+    <g transform="translate(762 232)" color="#ff98be" style="--start:-568px">
+      <g class="race"><use xlink:href="#ship"/></g>
+    </g>
+  </g>
+  <text class="score" x="1159" y="113" style="fill:#73eff7">92 pts</text>
+  <text class="score" x="1159" y="178" style="fill:#c3a0ff">81 pts</text>
+  <text class="score" x="1159" y="243" style="fill:#ff98be">68 pts</text>
+</svg>
